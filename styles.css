@@ -1,0 +1,63 @@
+:root{color-scheme:dark;--navy:#0B1120;--em:#10B981;--ink:#fff;--mute:#b7c2d6;--line:#ffffff24;--panel:#111a2ee6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--navy);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.btn,.logo{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+h1{font-size:clamp(52px,17vw,128px);line-height:.95;letter-spacing:-.04em}
+h2{font-size:clamp(28px,8vw,44px);line-height:1.15;margin-bottom:10px}
+p{color:var(--mute);margin:10px 0}
+a{color:var(--ink)}
+#scene{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;transition:opacity .5s}
+.nav{position:fixed;inset:0 0 auto;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;padding:calc(8px + env(safe-area-inset-top)) 14px 8px;background:#0b1120d9;backdrop-filter:blur(14px)}
+.nav a{text-decoration:none;font-size:13px}
+.nav nav{order:3;width:100%;display:flex;gap:16px}
+.nav .btn{margin:0;padding:8px 14px}
+.logo{font-weight:800}
+main{position:relative}
+section{min-height:100vh;min-height:100svh;max-width:960px;margin:auto;padding:110px 20px 60px}
+#hero{position:relative;text-align:center;isolation:isolate}
+#hero::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(#0b1120b3,#0b112033 55%,#0b1120),url(assets/hero-bg.jpg) center/cover;opacity:.55}
+.brush{display:block;width:min(420px,90%);margin:4px auto 0}
+.brush path{fill:none;stroke:var(--em);stroke-width:8;stroke-linecap:round}
+.character-hit{position:absolute;left:25%;right:25%;bottom:4%;height:38%;background:none;border:0;cursor:pointer}
+.btn{display:inline-block;margin:10px 4px 0 0;padding:13px 22px;border:1px solid var(--em);border-radius:40px;background:var(--em);color:var(--navy);font-weight:700;font-size:15px;text-decoration:none;cursor:pointer}
+.nav a.btn,a.btn{color:var(--navy)}
+.ghost,a.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:22px}
+.mock{height:190px;padding:20px;border-radius:18px;background:var(--c,#047857);filter:grayscale(1) contrast(.8);border:2px dashed #fff8;transition:filter .9s,border-color .9s}
+.mock i{display:block;height:10px;width:80%;margin-top:14px;border-radius:5px;background:#fff6}
+.mock i+i{width:55%}
+.mock span{display:inline-block;margin-top:24px;padding:6px 14px;border-radius:20px;background:#fff;color:var(--navy);font-size:13px;font-weight:600}
+.skin{--c:#9d4c6f}.hospital{--c:#2563eb}.hotel{--c:#92610e}
+.card h3{margin-top:8px;font-size:16px}
+.card.live .mock,.card:hover .mock,.card:focus .mock{filter:none;border-color:transparent}
+.timeline{position:relative}
+.timeline svg{position:absolute;inset:0;width:100%;height:100%;opacity:.8}
+#ribbon{fill:none;stroke:var(--em);stroke-width:8;stroke-linecap:round;vector-effect:non-scaling-stroke}
+ol{position:relative;list-style:none}
+li{width:78%;margin:36px 0;padding:18px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
+li:nth-child(even){margin-left:auto}
+#calc{max-width:600px}
+.badge{display:inline-block;padding:6px 14px;border:1px solid var(--em);border-radius:30px;color:var(--ink)}
+label{display:block;margin-top:20px;font-weight:600}
+output{color:var(--em)}
+input[type=range]{width:100%;height:44px;accent-color:var(--em)}
+.fees{display:grid;gap:8px;margin:10px 0}
+.fees div{display:flex;justify-content:space-between;padding:14px 16px;border-radius:12px;background:var(--panel)}
+dd{font-weight:700;font-size:20px}
+#cta{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+footer{margin-top:40px;font-size:13px}
+dialog{margin:auto;width:min(340px,92vw);max-height:90vh;overflow:auto;padding:22px;text-align:center;border:1px solid var(--line);border-radius:18px;background:var(--navy);color:var(--ink)}
+dialog::backdrop{background:#000b}
+#qr{display:flex;justify-content:center;margin:12px 0}
+#qr:empty{display:none}
+#qr img,#qr canvas{padding:10px;background:#fff;width:200px;height:200px}
+#upiText{overflow-wrap:anywhere;color:var(--em);font-weight:600;user-select:all}
+@media(min-width:800px){
+.nav nav{order:0;width:auto}
+#hero{text-align:left;padding-top:22vh}
+#hero p{max-width:420px}
+.brush{margin-left:0}
+.character-hit{left:55%;right:5%;height:70%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
