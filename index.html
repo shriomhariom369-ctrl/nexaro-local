@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nexaro Local: get found on Google Maps</title>
+<meta name="description" content="Local SEO, Google Maps, 3D websites and Google Ads for local businesses in India.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<header class="nav">
+  <a class="logo" href="#hero">◆ <span data-brand>Nexaro Local</span></a>
+  <nav><a href="#work">Work</a><a href="#how">How it works</a><a href="#calc">Fee calculator</a></nav>
+  <a class="btn" data-arattai target="_blank" rel="noopener">Chat on Arattai</a>
+</header>
+<main>
+  <section id="hero">
+    <h1>NEXARO<br>LOCAL</h1>
+    <svg class="brush" viewBox="0 0 300 30" aria-hidden="true"><path d="M5 20C60 4 120 28 180 14S260 8 295 16"/></svg>
+    <p>Get found on Google Maps. Get more calls and walk-ins.</p>
+    <a class="btn" data-arattai target="_blank" rel="noopener">Claim free audit</a>
+    <button class="character-hit" type="button" aria-label="Make the character wave"></button>
+  </section>
+
+  <section id="work">
+    <h2>From missing to live</h2>
+    <p>Sample concepts, not client work.</p>
+    <div class="cards">
+      <article class="card" tabindex="0"><div class="mock dental"><b>Your Dental Clinic</b><i></i><i></i><span>Book visit</span></div><h3>Dental clinic</h3></article>
+      <article class="card" tabindex="0"><div class="mock skin"><b>Your Skin Clinic</b><i></i><i></i><span>Ask a question</span></div><h3>Skin clinic</h3></article>
+      <article class="card" tabindex="0"><div class="mock hospital"><b>Your Hospital</b><i></i><i></i><span>Call now</span></div><h3>Hospital</h3></article>
+      <article class="card" tabindex="0"><div class="mock hotel"><b>Your Hotel</b><i></i><i></i><span>Check rooms</span></div><h3>Hotel</h3></article>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <div class="timeline">
+      <svg viewBox="0 0 100 400" preserveAspectRatio="none" aria-hidden="true"><path id="ribbon" d="M50 0C95 60 5 130 50 200S95 340 50 400"/></svg>
+      <ol>
+        <li><h3>Free Maps audit</h3><p>We find what is missing or wrong.</p></li>
+        <li><h3>1-page demo</h3><p>See your website before you decide.</p></li>
+        <li><h3>Climb local search</h3><p>Better profile, website and ads. No rank is guaranteed.</p></li>
+        <li><h3>₹0 upfront</h3><p>Pay as you grow, on written terms.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="calc">
+    <h2>Your turn</h2>
+    <p class="badge"><span data-slots>100</span> free demo slots</p>
+    <label for="income">Daily business income: <output id="incomeOut">₹1,000</output></label>
+    <input id="income" type="range" min="500" max="10000" step="500" value="1000">
+    <dl class="fees">
+      <div><dt>Daily fee</dt><dd id="feeDay">₹300</dd></div>
+      <div><dt>Weekly</dt><dd id="feeWeek">₹2,100</dd></div>
+      <div><dt>Monthly</dt><dd id="feeMonth">₹9,000</dd></div>
+    </dl>
+    <p>Estimate at <span data-percent>30</span>%. Ad spend is extra.</p>
+    <a class="btn" data-arattai target="_blank" rel="noopener">Claim free audit</a>
+    <button class="btn ghost" id="openPay" type="button">Pay via UPI</button>
+  </section>
+
+  <section id="cta">
+    <h2>Ready to be found?</h2>
+    <a class="btn" data-arattai target="_blank" rel="noopener">Chat on Arattai</a>
+    <a class="btn ghost" id="channel" target="_blank" rel="noopener" hidden>Follow our channel</a>
+    <footer><p data-hours></p><p>© 2026 <span data-brand>Nexaro Local</span></p></footer>
+  </section>
+</main>
+
+<dialog id="pay" aria-labelledby="payTitle">
+  <h2 id="payTitle">Pay by UPI</h2>
+  <p>Pay only the amount in your written quote.</p>
+  <div id="qr"></div>
+  <p id="upiText"></p>
+  <a class="btn" id="upiLink">Open UPI app</a>
+  <button class="btn ghost" id="copyUpi" type="button">Copy UPI ID</button>
+  <form method="dialog"><button class="btn ghost">Close</button></form>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="config.js"></script>
+<script src="scene3d.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
